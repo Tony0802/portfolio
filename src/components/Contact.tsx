@@ -95,7 +95,7 @@ export default function Contact() {
               Get a complete overview of my experience, technical skills, projects, and certifications in one document.
             </p>
             <a
-              href="/TonyAndrews-SoftwareEngineer.pdf"
+              href="/tony-andrews-resume.pdf"
               download
               className="inline-flex items-center gap-2 px-8 py-3 rounded-xl bg-[#38bdf8] text-[#060d1f] font-bold text-sm hover:bg-[#7dd3fc] transition-all duration-200 hover:shadow-lg hover:shadow-[#38bdf8]/25 group"
             >

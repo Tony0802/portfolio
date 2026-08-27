@@ -111,7 +111,7 @@ export default function Hero() {
             <div className="relative w-64 h-64 md:w-80 md:h-80 rounded-full overflow-hidden border-2 border-[#38bdf8]/30 glow-accent">
               <img
                 ref={imgRef}
-                src="/WhatsApp_Image_2026-06-13_at_12.31.35_PM.jpeg"
+                src="/tony.png"
                 alt="Tony Andrews S"
                 className="w-full h-full object-cover object-top transition-all duration-700"
                 style={{ opacity: 0, transform: 'scale(1.05)' }}

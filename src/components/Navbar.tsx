@@ -66,7 +66,7 @@ export default function Navbar() {
             </a>
           ))}
           <a
-            href="/TonyAndrews-SoftwareEngineer.pdf"
+            href="/tony-andrews-reume.pdf"
             download
             className="ml-4 px-4 py-2 text-sm font-semibold rounded-lg bg-[#38bdf8] text-[#060d1f] hover:bg-[#7dd3fc] transition-colors"
           >
@@ -96,7 +96,7 @@ export default function Navbar() {
             </a>
           ))}
           <a
-            href="/TonyAndrews-SoftwareEngineer.pdf"
+            href="/tony-andrews-resume.pdf"
             download
             className="mt-2 py-2 text-sm font-semibold text-center rounded-lg bg-[#38bdf8] text-[#060d1f]"
           >
